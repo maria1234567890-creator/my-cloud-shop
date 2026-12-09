@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Каталог товаров</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="page-header">
+    <h1>Каталог товаров</h1>
+    <p>Учебный проект — витрина</p>
+  </header>
+
+    <div class="catalog-controls">
+        <div class="catalog-field">
+            <label for="catalog-search">Поиск по названию</label>
+            <input id="catalog-search" type="search" />
+        </div>
+        <div class="catalog-field">
+            <label for="catalog-category">Категория</label>
+            <select id="catalog-category">
+                <option value="">Все категории</option>
+                <option value="Периферия">Периферия</option>
+                <option value="Мониторы">Мониторы</option>
+                <option value="Аудио">Аудио</option>
+            </select>
+        </div>
+        <button id="catalog-reset" type="button">Сбросить</button>
+    </div>
+    <p id="catalog-empty" role="status" hidden>Товары не найдены</p>
+
+  <main class="container">
+    <section class="catalog-grid" aria-label="Список товаров">
+      
+    </section>
+  </main>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

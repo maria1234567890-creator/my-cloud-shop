@@ -1,0 +1,129 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  background-color: #f6f7f9;
+  color: #181a1f;
+}
+
+.page-header,
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+
+  /* TODO: сетка из 2 колонок и отступ между карточками */
+}
+
+.product-card {
+  background: #ffffff;
+  border: 1px solid #dfe3ea;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+
+  /* TODO: сохраните существующее оформление карточки и добавьте вертикальную flex-раскладку */
+}
+
+.product-category {
+  display: inline-block;
+  font-size: 12px;
+  color: #525b6c;
+  margin-bottom: 6px;
+}
+
+.product-title {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.product-desc {
+  margin: 0 0 12px;
+  font-size: 14px;
+  color: #4a5260;
+}
+
+.product-price {
+  margin: 0 0 8px;
+  font-weight: 700;
+}
+
+.product-status {
+  margin: 0 0 12px;
+  font-size: 14px;
+}
+
+.is-available {
+  color: #157347;
+}
+
+.is-out {
+  color: #b02a37;
+}
+
+.product-btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: auto;
+
+  /* TODO: прижмите кнопку к низу карточки через margin-top: auto */
+}
+
+/* TODO: стили для .product-btn:enabled:hover и .product-btn:disabled */
+
+.product-btn:enabled:hover {
+  background-color: #1d4ed8;
+}
+
+.product-btn:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+@media (max-width: 640px) {
+  .catalog-grid {
+    grid-template-columns: 1fr;
+
+    /* TODO: 1 колонка для .catalog-grid */
+  }
+}
+
+.catalog-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.catalog-field {
+  display: grid;
+  flex: 1 1 180px;
+  min-width: 0;
+  gap: 4px;
+}
+
+.catalog-controls input,
+.catalog-controls select,
+.catalog-controls button {
+  min-width: 0;
+  padding: 8px 12px;
+  font: inherit;
+}
